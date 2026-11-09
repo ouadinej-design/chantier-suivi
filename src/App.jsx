@@ -9,6 +9,7 @@ import Dashboard from './components/Dashboard.jsx'
 import Settings from './components/Settings.jsx'
 import GanttView from './components/GanttView.jsx'
 import TachesDuJour from './components/TachesDuJour.jsx'
+import RapportBabar from './components/RapportBabar.jsx'
 
 const STORAGE_KEY = 'chantier-suivi-session'
 
@@ -75,6 +76,7 @@ export default function App() {
         {tab === 'checklist' && <Checklist user={user} />}
         {tab === 'gantt' && <GanttView user={user} />}
         {tab === 'dashboard' && isAdmin && <Dashboard onRead={() => setUnreadCount(0)} />}
+        {tab === 'rapport' && isAdmin && <RapportBabar />}
         {tab === 'reglages' && <Settings user={user} />}
       </div>
       <BottomNav tab={tab} setTab={setTab} isAdmin={isAdmin} unreadCount={unreadCount} />

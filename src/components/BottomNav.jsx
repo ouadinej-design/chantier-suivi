@@ -7,6 +7,7 @@ export default function BottomNav({ tab, setTab, isAdmin, unreadCount }) {
     { id: 'gantt', icon: '📅', label: 'Planning' },
   ]
   if (isAdmin) tabs.push({ id: 'dashboard', icon: '📊', label: 'Bilan' })
+  if (isAdmin) tabs.push({ id: 'rapport', icon: '🏗️', label: 'Rapport' })
   tabs.push({ id: 'reglages', icon: '⚙️', label: 'Réglages' })
 
   return (
